@@ -1,0 +1,6 @@
+ID,Severity,Start_Time,End_Time,Start_Lat,Start_Lng,State,City,Distance(mi),Weather_Condition,Visibility(mi),Precipitation(in),Sunrise_Sunset,Traffic_Signal,Junction
+A-1,2,2023-01-15 08:30:00,2023-01-15 09:00:00,34.05,-118.24,CA,Los Angeles,0.5,Clear,10.0,0.0,Day,True,False
+A-2,3,2023-01-15 17:45:00,2023-01-15 18:10:00,36.16,-115.15,NV,Las Vegas,1.2,Rain,6.0,0.2,Day,False,True
+A-3,4,2023-02-20 23:10:00,2023-02-20 23:40:00,40.71,-74.0,NY,New York,0.8,Snow,0.5,1.5,Night,True,True
+A-4,2,2023-03-10 14:05:00,2023-03-10 14:30:00,29.76,-95.36,TX,Houston,2.0,Fog,1.2,0.0,Day,False,False
+A-5,3,2023-04-05 07:20:00,2023-04-05 07:50:00,41.88,-87.63,IL,Chicago,1.5,Cloudy,8.0,0.0,Day,True,True
